@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Subhalaxmi Nayak resume</title>
+<meta name="claude:search" content="Interactive web resume of a PMP-certified program manager in Android set-top box, OTT and telecom. Visitors pick a role in a TV-guide style career timeline and read its details on a drawn television screen, filter roles by skill, and copy an email address. A light page in white and soft blue with navy text accents. Also called an online CV, portfolio page or career timeline.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0b1424);--ink:light-dark(#14213a,#e9eff9);--soft:light-dark(#46546d,#a9b8d0);--mint:light-dark(#e8eef7,#15233c);--peach:light-dark(#f4f7fb,#101c31);--teal:#1b3f7a;--line:light-dark(#c5d1e3,#2c4063);--hot:light-dark(#1f62c4,#7fb0ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.08;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px)}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:#e3edfa;padding-bottom:0}
+.id{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end}
+h1{font-size:clamp(34px,6vw,52px)}.id p{max-width:56ch;margin-top:10px;font-size:17px}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.act a,.act button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:8px;border:2px solid var(--teal);text-decoration:none;font-weight:600;background:var(--teal);color:#fff}
+.act .b{background:transparent;color:var(--ink);border-color:var(--ink)}
+.mail{flex-basis:100%;overflow-wrap:anywhere;font-size:15px}.act .mail a{padding:0;border:0;background:none;color:var(--ink);text-decoration:underline;min-height:32px}
+.tv{margin-top:32px;background:#b9c7da;border-radius:18px 18px 10px 10px;padding:12px 12px 26px;position:relative}
+.tv::after{content:"";position:absolute;right:22px;bottom:9px;width:8px;height:8px;border-radius:50%;background:#1f62c4}
+.scr{background:linear-gradient(160deg,#ffffff,#eef4fc);color:var(--ink);border-radius:8px;padding:clamp(18px,3vw,36px);min-height:400px;display:flex;flex-direction:column;gap:14px}
+.scr h2{font-size:clamp(26px,4vw,40px)}.scr .co{font-size:18px;font-weight:600}
+.scr ul{padding-left:20px;max-width:72ch;display:grid;gap:8px}
+.meta{font-size:15px;color:var(--soft)}
+.nav{margin-top:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.scr h2{color:var(--teal)}.nav button{background:var(--teal);color:#fff;border:0;border-radius:8px;padding:8px 18px;font-weight:600}
+.feet{display:flex;justify-content:space-between;padding:0 16%}.feet i{width:54px;height:20px;background:#b9c7da;clip-path:polygon(25% 0,75% 0,100% 100%,0 100%)}
+</style>
+<header class="band top"><div class="in">
+<div class="id">
+<div><h1>Subhalaxmi Nayak, PMP</h1>
+<p>Program Manager and Technical Project Manager in Bangalore, India. 15 years in IT, delivering Android set-top box, OTT and IPTV programs for telecom clients, now bringing AI into delivery.</p></div>
+<div class="act"><button id="copy" type="button">Copy email</button><a class="b" href="https://www.linkedin.com/in/subhalaxmi-nayak-pmp/">LinkedIn</a>
+<span class="mail"><a href="mailto:subhalaxmi.biet07@gmail.com">subhalaxmi.biet07@gmail.com</a></span></div>
+</div>
+<div class="tv"><section class="scr" id="scr" aria-label="Selected role">
+<div><p class="meta" id="when"></p><h2 id="role"></h2><p class="co" id="co"></p></div>
+<ul id="pts"></ul>
+<div class="nav"><button id="newer" type="button">Newer role</button><button id="older" type="button">Older role</button><span class="meta" id="pos" aria-live="polite"></span></div>
+</section></div>
+<div class="feet" aria-hidden="true"><i></i><i></i></div>
+</div></header>
+
+<style>
+.guide p.lead{margin:8px 0 18px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips button{border:1.5px solid var(--line);background:transparent;border-radius:8px;padding:6px 14px;font-size:15px}
+.chips [aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+.row{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:4px 18px;align-items:center;width:100%;text-align:left;background:transparent;border:0;border-top:1px solid var(--line);padding:9px 8px}
+.row:hover{background:var(--mint)}.row b{display:block;line-height:1.25}.row small{font-size:14px;color:var(--soft)}
+.bar{position:relative;height:26px;background:var(--mint);border-radius:4px;display:block}
+.bar i{position:absolute;inset-block:0;background:light-dark(#8ea6cb,#5b7bad);border-radius:4px;min-width:6px}
+.row[aria-pressed=true] .bar i{background:var(--hot)}.row.off .bar i{background:var(--line)}.row.off b{color:var(--soft);font-weight:500}
+.yrs{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:18px;padding:0 8px 6px;font-size:14px;color:var(--soft)}
+.yrs div{grid-column:2;display:flex;justify-content:space-between}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.yrs{grid-template-columns:minmax(0,1fr)}.yrs div{grid-column:1}.bar{height:16px}}
+</style>
+<section class="band guide"><div class="in">
+<h2>Career guide</h2>
+<p class="lead">Tap a role to put it on the screen above, or pick a skill to see where it was used.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter roles by skill"></div>
+<div class="yrs" aria-hidden="true"><div><span>2011</span><span>2015</span><span>2019</span><span>2023</span><span>2026</span></div></div>
+<div id="rows"></div>
+</div></section>
+
+<style>
+.win{background:#d6e5f9}.nums b{color:var(--teal)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:26px 0 34px}
+.nums b{display:block;font-size:clamp(38px,6vw,64px);line-height:1;font-weight:800}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 48px}.wins h3{font-size:20px;margin-bottom:5px}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.wins{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band win"><div class="in">
+<h2>Results clients can measure</h2>
+<div class="nums"><div><b>5/5</b>CSAT on a fixed-cost UI project, delivered on time and within budget</div><div><b>4.8+</b>out of 5, quarterly CSAT from a major Indian telecom operator</div><div><b>~20</b>Android STB programs overseen now</div><div><b>35+</b>people in the largest team led</div></div>
+<div class="wins">
+<div><h3>Proof of concept to full project</h3><p>Led a customized First Time Installation proof of concept, recently kicked off as a full project.</p></div>
+<div><h3>OTT programs at scale</h3><p>Delivered satellite, IP and OTT programs end to end, from subscription management to analytics and backend integration.</p></div>
+<div><h3>Customer Satisfaction Award</h3><p>Recognized for exceptional delivery and high client satisfaction.</p></div>
+</div></div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px 64px}
+.sk h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:16px}.sk dl{margin:0}.sk dt{font-weight:600}.sk dd{margin:0 0 14px;color:var(--soft)}
+@media(max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--mint)}footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer h2{font-size:clamp(24px,3vw,32px)}
+</style>
+<style>
+.ai{background:var(--peach)}.ai .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px;margin-top:24px}
+.ai ul{padding-left:20px;display:grid;gap:6px}.ai h3{font-size:21px;margin-bottom:8px;color:var(--hot)}
+@media(max-width:760px){.ai .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ai"><div class="in"><h2>AI in technical and program work</h2><div class="g">
+<div><h3>Technical</h3><ul><li>Explores new technology with AI assistants such as Claude and Copilot</li><li>Helps teams work through technical challenges and clear blockers</li><li>Led an AI-based data analysis proof of concept that became a full project</li></ul></div>
+<div><h3>Program management</h3><ul><li>Uses AI to prepare weekly reports on plans and status across programs</li><li>Publishes updates that keep management informed</li></ul></div>
+</div></div></section>
+
+<style>
+.tech{background:var(--mint)}.tech .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 56px;margin-top:24px}
+.tech h3{font-size:21px;margin-bottom:8px}.tech ul{padding-left:20px;display:grid;gap:4px}
+@media(max-width:900px){.tech .g{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tech .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band tech"><div class="in"><h2>Android technical skills</h2><div class="g">
+<div><h3>Mobile</h3><ul><li>Native Android SDK app development for phones and tablets</li><li>Ecommerce, maps and location tracking apps</li><li>Delivery across multiple Android OS versions</li></ul></div>
+<div><h3>TV launcher</h3><ul><li>Launcher programs for IPTV and hybrid platforms</li><li>Coordination across launcher, SDK and OEM teams</li></ul></div>
+<div><h3>Set-top box</h3><ul><li>Android STB lifecycle management and new development</li><li>Satellite, IPTV and OTT service integration</li><li>Programs across several Android versions and countries</li></ul></div>
+<div><h3>Infotainment</h3><ul><li>Infotainment project delivery and validation</li><li>Localization and dynamic UI themes</li></ul></div>
+<div><h3>IoT</h3><ul><li>IoT connectivity in mobile and infotainment products</li><li>Project delivery for US and Japan clients</li></ul></div>
+<div><h3>Embedded</h3><ul><li>Embedded validation with CAN tools</li><li>Static analysis, automation and system testing</li></ul></div>
+</div></div></section>
+<section class="band"><div class="in sk">
+<div><h2>Skills</h2><dl>
+<dt>Program delivery</dt><dd>Program and technical project management, release management, requirements analysis, resource coordination, quality management, fixed-cost delivery</dd>
+<dt>Governance</dt><dd>Risk, issue, dependency, change, budget and vendor management</dd>
+<dt>Agile</dt><dd>Scrum, Scaled Agile (SAFe), sprint planning, backlog prioritization</dd>
+<dt>Other domains</dt><dd>iOS, backend integration, analytics, digital payments</dd>
+<dt>Tools</dt><dd>Jira, Confluence, MS Project, Excel, Power BI</dd>
+<dt>Compliance</dt><dd>ISO, AS9100, CMMI Level 3</dd></dl></div>
+<div><h2>Certifications and education</h2><dl>
+<dt>Project Management Professional (PMP)</dt><dd>PMI, valid through Feb 2032</dd>
+<dt>Program Management Certification Course</dt><dd>Tata Elxsi, completed</dd>
+<dt>Gen AI and Agentic Systems</dt><dd>IIM Kozhikode, pursuing</dd>
+<dt>B.Tech, Electronics and Telecommunication</dt><dd>BPUT, Odisha, 2006 – 2010</dd></dl></div>
+</div></section>
+<footer class="band"><div class="in"><h2>Hiring for a program or technical project manager?</h2><div class="act"><button id="copy2" type="button">Copy email</button><a class="b" href="https://www.linkedin.com/in/subhalaxmi-nayak-pmp/">LinkedIn</a></div></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const R=[
+{r:'Program Manager (Consultant)',c:'Leading European telecom operator',e:'via Tata Elxsi, Bangalore',a:[2026,5],w:'May 2026 – present',t:['Program management','Android','Set-top box and TV','TV launcher'],p:['Oversee around 20 programs across locations and Android versions, from STB lifecycle to new development.','Work with the client’s national companies across multiple European countries.','Coordinate launcher, SDK, OEM and other stakeholders across programs.','Manage planning, budgets, risks, vendors and steering meetings with each national company.','Advanced from managing individual projects to a multi-country program portfolio.']},
+{r:'Program Manager',c:'European telecom and international pay-TV clients',e:'via Tata Elxsi, Bangalore',a:[2025,10],b:[2026,4],w:'Oct 2025 – Apr 2026',t:['Program management','Release management'],p:['European telecom operator: led 16 members on a fixed-cost UI project, on time and within budget, with 5/5 CSAT.','Pay-TV company (South Africa): as Release Manager, led 5 direct reports and coordinated multi-team releases.']},
+{r:'Technical Project Manager',c:'Major Indian telecom operator',e:'via Tata Elxsi, Bangalore',a:[2020,12],b:[2025,9],w:'Dec 2020 – Sep 2025',t:['Program management','Android','Mobile apps','Set-top box and TV','TV launcher','OTT and IPTV','Agile and SAFe'],p:['Maintained a quarterly CSAT rating of 4.8+ out of 5, reaching a maximum of 5/5.','Owned OTT, TV launcher, mobile, backend and analytics programs for over 6 million Android users.','Led cross-functional and multi-vendor teams to scope, schedule, cost and quality.','Defined and executed IPTV product roadmaps, aligned with business goals and customer needs.','Improved OTT application KPIs, including scalability, response times and user engagement.','Implemented Agile/SAFe practices, reducing release cycle times.']},
+{r:'Senior Specialist / Delivery Lead',c:'Collabera, Philippines (onsite)',e:'Clients: leading Philippine telecom and digital payments companies',a:[2019,12],b:[2020,12],w:'Dec 2019 – Dec 2020',t:['Program management','Android','Mobile apps','Release management','Agile and SAFe','Ecommerce'],p:['Based in the Philippines as the primary interface between client leadership and offshore teams.','Led a large-scale digital payments mobile application with millions of active users.','Delivered ecommerce projects alongside digital payments.','Managed 20+ members across Android, iOS, Backend, Frontend, QA and Alibaba Cloud integration.','Owned sprint planning, backlog prioritization, release coordination and delivery commitments.','Headed delivery for the telecom client, leading on-site PMs and Business Relationship Managers.']},
+{r:'Specialist',c:'Tata Elxsi',e:'Bangalore, India',a:[2018,10],b:[2019,12],w:'Oct 2018 – Dec 2019',t:['Android','Mobile apps'],p:['Led a 15-member Android team as Technical Lead, turning business requirements into mobile solutions.']},
+{r:'Associate Project Lead',c:'EASI Engineering',e:'Bangalore, for US and Japan clients',a:[2015,6],b:[2018,7],w:'Jun 2015 – Jul 2018',t:['Android','Mobile apps','Embedded and infotainment','IoT'],p:['Led 11+ member teams on parallel mobile, infotainment, embedded, automation and quality projects.','Delivered mobile and infotainment solutions with localization, IoT connectivity and dynamic UI themes.','Delivered embedded validation programs involving CAN tools, static analysis, automation and system testing.','Key contributor to AS9100, ISO and CMMI Level 3 audits.','Reduced blocker resolution time by 30% through technical leadership and team mentoring.']},
+{r:'Software Engineer (Android)',c:'Monday Venture',e:'Bangalore, India',a:[2013,7],b:[2015,6],w:'Jul 2013 – Jun 2015',t:['Android','Mobile apps','Ecommerce'],p:['Delivered multiple Android apps, including ecommerce and location tracking solutions.']},
+{r:'Android Developer',c:'Albus Technology',e:'Odisha, India',a:[2011,6],b:[2013,2],w:'Jun 2011 – Feb 2013',t:['Android','Mobile apps'],p:['Developed mobile and tablet apps, including maps, with the native Android SDK, from scratch to release.']}
+];
+const S=['All',...new Set(R.flatMap(x=>x.t))],m=d=>(d[0]-2011)*12+d[1]-1,T=192;
+let cur=0,skill='All';
+$('chips').innerHTML=S.map(s=>`<button type="button" aria-pressed="${s==='All'}">${s==='All'?'All roles':s}</button>`).join('');
+$('rows').innerHTML=R.map(x=>{const l=m(x.a),e=x.b?m(x.b)+1:T;return `<button type="button" class="row"><span><b>${x.r}</b><small>${x.c}</small></span><span class="bar"><i style="left:${l/T*100}%;width:${(e-l)/T*100}%"></i></span></button>`}).join('');
+const rows=[...$('rows').children],chips=[...$('chips').children],hit=i=>skill==='All'||R[i].t.includes(skill);
+const list=()=>R.map((_,i)=>i).filter(hit);
+function draw(){
+  const x=R[cur],l=list(),k=l.indexOf(cur);
+  $('when').textContent=x.w;$('role').textContent=x.r;$('co').textContent=x.c+' · '+x.e;
+  $('pts').innerHTML=x.p.map(p=>`<li>${p}</li>`).join('');
+  $('pos').textContent=`Role ${k+1} of ${l.length}`+(skill==='All'?'':` with ${skill}`);
+  rows.forEach((r,i)=>{r.setAttribute('aria-pressed',i===cur);r.classList.toggle('off',!hit(i))});
+  chips.forEach((c,i)=>c.setAttribute('aria-pressed',S[i]===skill));
+}
+const step=d=>{const l=list();cur=l[(l.indexOf(cur)+d+l.length)%l.length];draw()};
+$('newer').onclick=()=>step(-1);$('older').onclick=()=>step(1);
+rows.forEach((r,i)=>r.onclick=()=>{if(!hit(i))skill='All';cur=i;draw();$('scr').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+chips.forEach((c,i)=>c.onclick=()=>{skill=S[i];if(!hit(cur))cur=list()[0];draw()});
+for(const id of['copy','copy2'])$(id).onclick=async()=>{let t='Email copied';try{await navigator.clipboard.writeText('subhalaxmi.biet07@gmail.com')}catch{t='subhalaxmi.biet07@gmail.com'}$(id).textContent=t;setTimeout(()=>$(id).textContent='Copy email',3000)};
+draw();
+}
+</script>
+</body>
+</html>
